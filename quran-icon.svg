@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#245f48"/>
+      <stop offset="1" stop-color="#102d23"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d998"/>
+      <stop offset="1" stop-color="#c59a4c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="29" fill="url(#bg)"/>
+  <rect x="11" y="11" width="106" height="106" rx="24" fill="none" stroke="#e4c981" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M64 24 72 35 85 34 88 47 100 54 94 66 100 78 88 85 85 98 72 97 64 108 56 97 43 98 40 85 28 78 34 66 28 54 40 47 43 34 56 35Z" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M64 47c-9-7-19-8-29-4v37c10-4 20-3 29 4 9-7 19-8 29-4V43c-10-4-20-3-29 4Z" fill="#fffdf4" fill-opacity=".12" stroke="#f1dfae" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M64 47v37M42 52c6-1 12 0 17 3M42 62c6-1 12 0 17 3M86 52c-6-1-12 0-17 3M86 62c-6-1-12 0-17 3" fill="none" stroke="#e4c981" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 31v5m-2.5-2.5h5" stroke="#f5e6b8" stroke-width="2" stroke-linecap="round"/>
+</svg>
